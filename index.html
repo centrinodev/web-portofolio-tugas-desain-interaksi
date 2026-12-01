@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fachrezy Centrino Duo | Web Pribadi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a class="logo" href="#home">Fachrezy Centrino Duo</a>
+            <nav class="menu">
+                <a class="btn" href="#home">Home</a>
+                <a class="btn" href="#pendidikan">Pendidikan</a>
+                <a class="btn" href="#jadwal">Jadwal Kuliah</a>
+                <a class="btn" href="#aktivitas">Aktivitas</a>
+                <select name="info_lain" id="info_lain" onchange="location.href=this.value" class="btn">
+                    <option value="">Info Lain</option>
+                    <option value="#keahlian">Keahlian</option>
+                    <option value="#bahasa">Bahasa</option>
+                    <option value="#hobi">Hobi</option>
+                    <option value="#kontak">kontak</option>
+                </select>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <p class="greeting">Selamat datang di web pribadi saya</p>
+                <h1>Halo, saya Fachrezy Centrino Duo.</h1>
+                <p class="lead">
+                    Mahasiswa semester 1 Teknologi Rekayasa Perangkat Lunak yang suka membangun hal-hal kecil
+                    yang berguna.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-solid" href="#pendidikan">Lihat Pendidikan</a>
+                    <a class="btn" href="#info">Hubungi Saya</a>
+                </div>
+            </div>
+
+            <div class="photo"><img src="foto.jpeg" alt="Foto Fachrezy Centrino Duo"></div>
+        </div>
+
+        <div class="container">
+            <dl class="facts">
+                <div>
+                    <dt>Nama lengkap</dt>
+                    <dd>Fachrezy Centrino Duo</dd>
+                </div>
+                <div>
+                    <dt>Asal</dt>
+                    <dd>Banyuwangi, Jawa Timur</dd>
+                </div>
+                <div>
+                    <dt>Kampus</dt>
+                    <dd>Politeknik Negeri Banyuwangi</dd>
+                </div>
+                <div>
+                    <dt>Program studi</dt>
+                    <dd>Teknologi Rekayasa Perangkat Lunak</dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="pendidikan" class="section">
+        <div class="container">
+            <h2>Pendidikan</h2>
+
+            <h3>Pendidikan formal</h3>
+            <ul class="entries">
+                <li>
+                    <span class="when">Sekarang</span>
+                    <div>
+                        <strong>Politeknik Negeri Banyuwangi</strong>
+                        <p>D4 Teknologi Rekayasa Perangkat Lunak</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2023 - 2026</span>
+                    <div>
+                        <strong>SMK Negeri 1 Banyuwangi</strong>
+                        <p>Jurusan Pengembangan Perangkat Lunak dan Gim</p>
+                    </div>
+                </li>
+            </ul>
+
+            <h3>Pelatihan</h3>
+            <ul class="entries">
+                <li>
+                    <span class="when">November 2026</span>
+                    <div>
+                        <strong>Web Development</strong>
+                        <p>Penyelenggara: Sololearn. Mempelajari HTML, CSS, dan Javascript</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Februari 2026</span>
+                    <div>
+                        <strong>Sertifikasi Profesi bidang Software Developer</strong>
+                        <p>Penyelenggara: Badan Nasional Sertifikasi Profesi. Membuat website menggunakan PHP Native.
+                        </p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Juli - Desember 2025</span>
+                    <div>
+                        <strong>Praktik Lapangan Kerja SMK</strong>
+                        <p>Tempat: PT Digital Edu Indonesia (GYPEM). Membuat website menggunakan Laravel, Wordpress,
+                            React, dan Tailwind, serta mengikuti kepanitiaan event Olimpiade.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- JADWAL KULIAH -->
+    <section id="jadwal" class="section section-alt">
+        <div class="container">
+            <h2>Jadwal Kuliah</h2>
+            <p class="note">Semester Ganjil (1)</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hari</th>
+                        <th>Pukul</th>
+                        <th>Ruang</th>
+                        <th>Mata Kuliah</th>
+                        <th>Dosen Pengampu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- SENIN -->
+                    <tr>
+                        <td rowspan="2"><strong>SENIN</strong></td>
+                        <td>07.30-09.10</td>
+                        <td>Lab Coworking</td>
+                        <td>Algoritma dan Pemrograman</td>
+                        <td>Eka Novita Sari, S.Kom., M.Kom</td>
+                    </tr>
+                    <tr>
+                        <td>09.10-11.40</td>
+                        <td>Lab Coworking</td>
+                        <td>Praktikum Algoritma dan Pemrograman</td>
+                        <td>Eka Novita Sari, S.Kom., M.Kom</td>
+                    </tr>
+
+                    <!-- SELASA -->
+                    <tr>
+                        <td rowspan="3"><strong>SELASA</strong></td>
+                        <td>09.10-10.50</td>
+                        <td>A3.02</td>
+                        <td>Bahasa Inggris</td>
+                        <td>Subayil, M.Pd</td>
+                    </tr>
+                    <tr>
+                        <td>12.30-13.20</td>
+                        <td>Lab Program 2</td>
+                        <td>Desain Interaksi</td>
+                        <td>Farizi Panduardi, S.T., M.T</td>
+                    </tr>
+                    <tr>
+                        <td>13.20-16.20</td>
+                        <td>Lab Program 2</td>
+                        <td>Praktikum Desain Interaksi</td>
+                        <td>Farizi Panduardi, S.T., M.T</td>
+                    </tr>
+
+                    <!-- RABU -->
+                    <tr>
+                        <td rowspan="3"><strong>RABU</strong></td>
+                        <td>09.10-10.50</td>
+                        <td>G7.04</td>
+                        <td>Keselamatan dan Kesehatan Kerja</td>
+                        <td>Arif Fahmi, S.T., M.T</td>
+                    </tr>
+                    <tr>
+                        <td>12.30-14.10</td>
+                        <td>A3.01</td>
+                        <td>Pengantar Teknologi Informasi</td>
+                        <td>Furiansyah Dipraja, S.T., M.Kom</td>
+                    </tr>
+                    <tr>
+                        <td>14.10-16.20</td>
+                        <td>A3.01</td>
+                        <td>Praktikum Pengantar Teknologi Informasi</td>
+                        <td>Furiansyah Dipraja, S.T., M.Kom</td>
+                    </tr>
+
+                    <!-- KAMIS -->
+                    <tr>
+                        <td rowspan="3"><strong>KAMIS</strong></td>
+                        <td>07.30-09.10</td>
+                        <td>A3.01</td>
+                        <td>Matematika Teknik</td>
+                        <td>Siska Aprilia Hardiyanti, S.Pd., M.Si</td>
+                    </tr>
+                    <tr>
+                        <td>09.10-10.50</td>
+                        <td>G7.10</td>
+                        <td>Matematika Diskrit</td>
+                        <td>Arum Andary Ratri, S.Si, M.Si</td>
+                    </tr>
+                    <tr>
+                        <td>12.30-16.20</td>
+                        <td>Lab Design</td>
+                        <td>Praktikum Sistem Operasi</td>
+                        <td>Setyan Purnama Kristanto, S.Kom., M.Kom</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- AKTIVITAS -->
+    <section id="aktivitas" class="section">
+        <div class="container">
+            <h2>Aktivitas</h2>
+            <p class="note">Pengalaman organisasi, kepanitiaan, pekerjaan, dan kegiatan profesional.</p>
+
+            <ul class="entries">
+                <!-- 2026 -->
+                <li>
+                    <span class="when">2026</span>
+                    <div>
+                        <strong>Panitia Koordinator Lapangan PKJ JBI Poliwangi 2026 Day 2</strong>
+                        <p>Bertanggung jawab dalam koordinasi dan pengawasan kegiatan di lapangan.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2026</span>
+                    <div>
+                        <strong>Kasir Toko Tata Plastik</strong>
+                        <p>Melayani transaksi pelanggan dan mengelola pembayaran.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2026</span>
+                    <div>
+                        <strong>Cleaning Service Casual Ramadhan 2026 - PT Ramayana Lestari Sentosa Tbk.</strong>
+                        <p>Menjalankan tugas kebersihan dan menjaga kenyamanan lingkungan kerja.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2026</span>
+                    <div>
+                        <strong>Volunteer Marshal Banyuwangi10K</strong>
+                        <p>Membantu kelancaran acara dengan mendukung pengaturan dan pengarahan peserta di lapangan.</p>
+                    </div>
+                </li>
+
+                <!-- 2025 -->
+                <li>
+                    <span class="when">2025</span>
+                    <div>
+                        <strong>Panitia GALAKSI SMA/SMK/MA Se-Banyuwangi Kota</strong>
+                        <p>Berpartisipasi dalam penyelenggaraan kegiatan GALAKSI tingkat Banyuwangi Kota.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2025</span>
+                    <div>
+                        <strong>Web Developer Magang - PT Digital Edu Indonesia</strong>
+                        <p>Memperoleh pengalaman kerja dalam pengembangan website selama masa magang.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2025</span>
+                    <div>
+                        <strong>Pendamping Panitia Olimpiade FIKKIA GYPEM x Universitas Airlangga</strong>
+                        <p>Mendukung koordinasi panitia dan membantu kelancaran pelaksanaan olimpiade.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2025</span>
+                    <div>
+                        <strong>Panitia Acara Kemerdekaan GYPEM x Kelurahan Panderejo</strong>
+                        <p>Berpartisipasi dalam persiapan dan pelaksanaan kegiatan peringatan kemerdekaan.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2025</span>
+                    <div>
+                        <strong>Panitia Olimpiade Bahasa GYPEM x Poliwangi</strong>
+                        <p>Terlibat dalam penyelenggaraan kegiatan olimpiade bahasa.</p>
+                    </div>
+                </li>
+
+                <!-- 2024 -->
+                <li>
+                    <span class="when">2024</span>
+                    <div>
+                        <strong>Panitia PTA SMK Negeri 1 Banyuwangi</strong>
+                        <p>Berpartisipasi dalam persiapan dan pelaksanaan kegiatan Penerimaan Tamu Ambalan.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2024</span>
+                    <div>
+                        <strong>Panitia Perkemahan SDN 2 Banjarsari</strong>
+                        <p>Membantu pelaksanaan kegiatan perkemahan dan koordinasi peserta.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2024</span>
+                    <div>
+                        <strong>Panitia Perkemahan SDN Sobo</strong>
+                        <p>Terlibat dalam persiapan dan pelaksanaan kegiatan perkemahan.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2024</span>
+                    <div>
+                        <strong>Panitia LDKS SMK Negeri 1 Banyuwangi</strong>
+                        <p>Mendukung penyelenggaraan kegiatan Latihan Dasar Kepemimpinan Siswa.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2024</span>
+                    <div>
+                        <strong>Panitia TAKTIS SMA/SMK/MA Se-Banyuwangi</strong>
+                        <p>Berpartisipasi dalam kepanitiaan kegiatan tingkat SMA/SMK/MA se-Banyuwangi.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+
+    <!-- KEAHLIAN -->
+    <section id="keahlian" class="section section-alt">
+        <div class="container">
+            <h2>Keahlian</h2>
+            <p class="note">Hal-hal yang sedang saya pelajari dan sudah bisa saya kerjakan.</p>
+
+            <div class="skill-list">
+                <div class="skill">
+                    <div class="skill-head">
+                        <span>HTML dan CSS</span>
+                        <span class="level">Mahir</span>
+                    </div>
+                    <div class="bar"><span class="w100"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-head">
+                        <span>Web Development dengan Laravel</span>
+                        <span class="level">Cukup Mahir</span>
+                    </div>
+                    <div class="bar"><span class="w80"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-head">
+                        <span>Web Deployment dengan CPanel</span>
+                        <span class="level">Cukup Mahir</span>
+                    </div>
+                    <div class="bar"><span class="w80"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-head">
+                        <span>UI/UX Design dengan Figma</span>
+                        <span class="level">Cukup Mahir</span>
+                    </div>
+                    <div class="bar"><span class="w80"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-head">
+                        <span>Web Development dengan AdonisJS</span>
+                        <span class="level">Menengah</span>
+                    </div>
+                    <div class="bar"><span class="w65"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-head">
+                        <span>NodeJS</span>
+                        <span class="level">Menengah</span>
+                    </div>
+                    <div class="bar"><span class="w65"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAHASA -->
+    <section id="bahasa" class="section">
+        <div class="container">
+            <h2>Bahasa</h2>
+            <p class="note">Bahasa yang saya gunakan sehari-hari.</p>
+
+            <div class="lang-grid">
+                <div class="lang">
+                    <h3>Indonesia</h3>
+                    <p>Aktif. Dipakai untuk berbicara, menulis, dan presentasi.</p>
+                    <div class="dots">
+                        <span class="dot on"></span>
+                        <span class="dot on"></span>
+                        <span class="dot on"></span>
+                        <span class="dot on"></span>
+                        <span class="dot on"></span>
+                    </div>
+                </div>
+
+                <div class="lang">
+                    <h3>Inggris</h3>
+                    <p>Pasif. Terbiasa membaca dokumentasi dan menonton video.</p>
+                    <div class="dots">
+                        <span class="dot on"></span>
+                        <span class="dot on"></span>
+                        <span class="dot on"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOBI -->
+    <section id="hobi" class="section section-alt">
+        <div class="container">
+            <h2>Hobi</h2>
+            <p class="note">Cara saya mengisi waktu di luar layar.</p>
+
+            <div class="hobby-grid">
+                <div class="hobby">
+                    <div class="icon">⛰️</div>
+                    <h3>Naik Gunung</h3>
+                    <p>Mencari tantangan dan pemandangan yang tidak ada di kota.</p>
+                </div>
+
+                <div class="hobby">
+                    <div class="icon">🏃</div>
+                    <h3>Lari</h3>
+                    <p>Cara sederhana menjaga badan dan menjernihkan pikiran.</p>
+                </div>
+
+                <div class="hobby">
+                    <div class="icon">💻</div>
+                    <h3>Ngoding</h3>
+                    <p>Membuat sesuatu dari nol, sedikit demi sedikit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="section">
+        <div class="container">
+            <h2>Kontak</h2>
+            <p class="note">Ingin berdiskusi atau berkenalan? Silakan hubungi saya.</p>
+
+            <div class="contact-list">
+                <a class="contact-row" href="https://instagram.com/cen3no" target="_blank" rel="noopener">
+                    <span class="contact-name">Instagram</span>
+                    <span class="contact-info">@cen3no</span>
+                </a>
+
+                <a class="contact-row" href="https://github.com/centrinodev" target="_blank" rel="noopener">
+                    <span class="contact-name">GitHub</span>
+                    <span class="contact-info">github.com/centrinodev</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Fachrezy Centrino Duo</p>
+            <a href="#home">Kembali ke atas</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
